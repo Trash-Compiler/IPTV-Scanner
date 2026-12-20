@@ -1,3 +1,7 @@
+# Abandoned - Sorry
+I don't know what I am doing; I made this with AI, and I want to abandon AI for my work. And learn something after seeing how uninspiring and uncreative people can be.
+Services will be discontinued today; there will no longer be any new updates. This is no longer fun for me anymore.
+
 # IPTV Scanner
 
 Live TV guide and channel scanner. Scrapes public IPTV playlists, stores them in **SQLite**, health-checks streams in the background, and serves a Roku-style web guide plus a public channels API.
